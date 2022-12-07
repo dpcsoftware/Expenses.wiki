@@ -1,0 +1,3 @@
+O aplicativo Despesas não coleta nenhum tipo de dado dos seus usuários. Os dados são armazenados apenas localmente no telefone dos usuários. O código do aplicativo não se conecta a nenhum servidor web de nenhum tipo. Os usuários têm a oportunidade de gerenciar os dados gerados através das funcionalidades de exportação do aplicativo.
+
+Tenha em mente, no entanto, que o Sistema Operacional Android pode ter funcionalidades que fazem uso dos dados gerados pelo usuário e o enviam para servidores web (Por exemplo: backup automático, relatório de falhas, estatísticas de uso). Nós não nos responsabilizamos por nenhum processamento de dados de usuário realizado pelo Sistema Operacional Android.
